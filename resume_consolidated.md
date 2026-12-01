@@ -54,7 +54,7 @@ Glitnir Ticketing, New York, NY
 
 * **Developer Enablement & Tooling:** Authored the open-source **"ADK Agent Starter Kit"** and developed high-impact AI utilities, including **mcp-on-cloudrun** (high-performance MCP deployments), to simplify the creation of agentic workflows and client-side implementations for thousands of developers.  
 * **AI Transformation:** Architected an AI-first engineering culture by integrating agentic coding tools — Claude Code, OpenAI Codex, Gemini CLI — and MCP across the software development lifecycle, from code review and testing to legacy migration.  
-* **Cloud Infrastructure:** Designed and managed a multi-cloud (GCP & AWS) enterprise SaaS platform processing **$20M+ in annual transactions** with **99.9% availability**.  
+* **Cloud Infrastructure:** Designed and managed a multi-cloud (GCP & AWS), multi-tenant enterprise SaaS platform serving **50+ customers** and processing millions of transactions (**$20M+ a year**) with **99.9% availability**.  
 * **Regulatory Compliance:** Engineered and maintained a zero-trust architecture, securing **15+ consecutive years of PCI-DSS compliance**.  
 * **Legacy Modernization:** Developed **refactor**, an AI-assisted toolset for automating the migration of legacy monoliths to modern, cloud-native microservices.
 

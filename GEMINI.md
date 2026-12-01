@@ -31,7 +31,7 @@ This repo is **public**. Committed files carry only email + city/state/ZIP — n
 
 ## Content rules (accuracy — do not violate)
 
-- **Never invent metrics.** Unmeasured percentages were deliberately removed. Every number must be verifiable: $20M+ transactions, 99.9% availability, 15+ years PCI-DSS, 300+ articles, 170+ repos, ~1,000 Docker pulls (refresh from hub.docker.com/u/xbill9 when touching that line).
+- **Never invent metrics.** Unmeasured percentages were deliberately removed. Every number must be verifiable: $20M+ transactions, millions of transactions, 50+ customers (multi-tenant), 99.9% availability, 15+ years PCI-DSS, 300+ articles, 170+ repos, ~1,000 Docker pulls (refresh from hub.docker.com/u/xbill9 when touching that line).
 - Gemma 4 on AWS Inferentia2 is the "**first community port**" — not "first port".
 - Google Cloud Next 2026: William **TA'd a post-event workshop** on the keynote demos. He did not author the keynote code and was not a keynote TA. The `next26` repo is Google's demo code, not his.
 - Claims should trace to public artifacts: github.com/xbill9, huggingface.co/xbill9, hub.docker.com/u/xbill9, dev.to/xbill, medium.com/@xbill999.

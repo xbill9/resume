@@ -67,8 +67,8 @@ workflow development for thousands of developers.
 
 Architected an AI-first engineering culture by integrating agentic coding tools — Claude Code, OpenAI Codex, Gemini
 CLI — and MCP across the software development lifecycle.
- Designed and managed a multi-cloud (GCP & AWS) enterprise SaaS platform processing $20M+ in annual transactions
-with 99.9% availability.
+ Designed and managed a multi-cloud (GCP & AWS), multi-tenant enterprise SaaS platform serving 50+ customers and
+processing millions of transactions ($20M+ a year) with 99.9% availability.
  Engineered and maintained a zero-trust architecture, securing 15+ consecutive years of PCI-DSS compliance.
 Chief Technology Officer
 Authentidate Sports, New York, NY
